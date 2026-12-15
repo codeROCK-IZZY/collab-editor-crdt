@@ -1,0 +1,6 @@
+node_modules/
+data/
+public/app.js
+dist/
+docs/images/offline-*.png
+docs/images/merged.png

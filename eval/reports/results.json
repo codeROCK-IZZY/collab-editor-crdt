@@ -1,0 +1,238 @@
+{
+  "seeds": 500,
+  "node": "v22.8.0",
+  "sessions": [
+    {
+      "design": "fugue",
+      "network": "fifo",
+      "sessions": 500,
+      "converged_pct": 100,
+      "survived_pct": 100
+    },
+    {
+      "design": "rga",
+      "network": "fifo",
+      "sessions": 500,
+      "converged_pct": 100,
+      "survived_pct": 100
+    },
+    {
+      "design": "positional",
+      "network": "fifo",
+      "sessions": 500,
+      "converged_pct": 0,
+      "survived_pct": 72.1
+    },
+    {
+      "design": "lww",
+      "network": "fifo",
+      "sessions": 500,
+      "converged_pct": 100,
+      "survived_pct": 39.2
+    },
+    {
+      "design": "fugue",
+      "network": "reorder",
+      "sessions": 500,
+      "converged_pct": 100,
+      "survived_pct": 100
+    },
+    {
+      "design": "rga",
+      "network": "reorder",
+      "sessions": 500,
+      "converged_pct": 100,
+      "survived_pct": 100
+    },
+    {
+      "design": "positional",
+      "network": "reorder",
+      "sessions": 500,
+      "converged_pct": 0,
+      "survived_pct": 71.8
+    },
+    {
+      "design": "lww",
+      "network": "reorder",
+      "sessions": 500,
+      "converged_pct": 100,
+      "survived_pct": 42.5
+    }
+  ],
+  "words": [
+    {
+      "design": "fugue",
+      "mode": "forward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 100,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "rga",
+      "mode": "forward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 100,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "positional",
+      "mode": "forward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 0,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "lww",
+      "mode": "forward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 0
+    },
+    {
+      "design": "fugue",
+      "mode": "forward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 100,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "rga",
+      "mode": "forward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 100,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "positional",
+      "mode": "forward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 0,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "lww",
+      "mode": "forward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 0
+    },
+    {
+      "design": "fugue",
+      "mode": "backward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 100,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "rga",
+      "mode": "backward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "positional",
+      "mode": "backward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 0,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "lww",
+      "mode": "backward",
+      "peers": 2,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 0
+    },
+    {
+      "design": "fugue",
+      "mode": "backward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 100,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "rga",
+      "mode": "backward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "positional",
+      "mode": "backward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 0,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 100
+    },
+    {
+      "design": "lww",
+      "mode": "backward",
+      "peers": 3,
+      "trials": 500,
+      "converged_pct": 100,
+      "words_intact_pct": 0,
+      "nothing_lost_pct": 0
+    }
+  ],
+  "perf": [
+    {
+      "algorithm": "fugue",
+      "chars": 5000,
+      "local_ops_per_sec": 202967,
+      "remote_ops_per_sec": 387904,
+      "bytes_per_insert_op": 113
+    },
+    {
+      "algorithm": "rga",
+      "chars": 5000,
+      "local_ops_per_sec": 211003,
+      "remote_ops_per_sec": 525735,
+      "bytes_per_insert_op": 102
+    },
+    {
+      "algorithm": "fugue",
+      "chars": 20000,
+      "local_ops_per_sec": 25648,
+      "remote_ops_per_sec": 125214,
+      "bytes_per_insert_op": 115
+    },
+    {
+      "algorithm": "rga",
+      "chars": 20000,
+      "local_ops_per_sec": 41069,
+      "remote_ops_per_sec": 165662,
+      "bytes_per_insert_op": 104
+    }
+  ]
+}

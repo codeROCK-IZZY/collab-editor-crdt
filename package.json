@@ -1,0 +1,32 @@
+{
+  "name": "collab-editor-crdt",
+  "version": "1.0.0",
+  "description": "Collaborative text editing with the Fugue sequence CRDT, measured against RGA and naive approaches.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc -p . --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "test": "vitest run",
+    "eval": "tsx src/sim/evaluate.ts",
+    "build:client": "esbuild src/client/main.ts --bundle --format=esm --outfile=public/app.js",
+    "start": "npm run build:client && tsx src/server/server.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "fast-check": "^4.11.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^4.1.12"
+  }
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shared notes</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Shared notes</h1>
+      <p class="meta">You are <code id="replica"></code></p>
+      <p id="status" role="status" data-state="connecting">Connecting</p>
+      <button id="toggle" type="button">Go offline</button>
+    </header>
+    <main>
+      <label for="editor" class="visually-hidden">Document</label>
+      <textarea
+        id="editor"
+        spellcheck="false"
+        autofocus
+        placeholder="Type here, then open this page in a second window."
+      ></textarea>
+    </main>
+    <footer>
+      <p>
+        Every keystroke is a CRDT operation (Fugue). Edits made offline in two windows merge when both reconnect, and
+        words typed into the same place stay whole.
+      </p>
+    </footer>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

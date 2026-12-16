@@ -3,3 +3,4 @@ data
 public/app.js
 eval/reports
 dist
+package-lock.json
